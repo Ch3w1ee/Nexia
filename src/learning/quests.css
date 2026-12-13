@@ -1,0 +1,89 @@
+.quests-header .header-inner { min-height: 78px; padding-top: 14px; }
+.quests-header h1 { font-size: clamp(1.6rem, 4.9vw, 2.25rem); }
+.content.quests-content { padding-block: 12px 18px; }
+.quests-page { gap: 18px; }
+.quests-page .quests-progress { padding: 15px; }
+.quests-progress .progress-copy { display: grid; gap: 10px; margin-top: 12px; }
+.quests-progress .progress-copy progress { margin-top: 0; }
+.quests-progress .progress-label { align-items: start; flex-wrap: wrap; }
+.quests-progress .quests-progress-tip { display: none; font-size: .83rem; }
+.quests-section { gap: 14px; }
+.quests-page .quest-filters { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.quests-page .quest-filters button { min-height: 44px; overflow-wrap: anywhere; }
+.quests-page .quest-grid { grid-template-columns: minmax(0, 1fr); gap: 11px; }
+.quests-page .quest-card { gap: 10px; padding: 12px; }
+.quest-card .task-main { align-items: center; min-width: 0; gap: 10px; }
+.quest-card .task-main > div { flex: 1; min-width: 0; }
+.quest-card .task-main p { overflow-wrap: anywhere; font-size: .76rem; }
+.quest-disclosure {
+  display: grid; flex: 0 0 44px; min-width: 44px; min-height: 44px;
+  place-items: center; color: var(--accent); background: transparent; border: 0;
+  border-radius: 8px; cursor: pointer;
+}
+.quest-disclosure[aria-expanded="true"] svg { transform: rotate(90deg); }
+.quest-card .task-meta { margin-inline-start: 50px; flex-wrap: wrap; }
+.quest-card .task-action { display: none; }
+.quest-card-expanded .task-action { display: block; }
+.quest-card-actions .action { min-height: 48px; line-height: 1.25; }
+.quest-card-actions .quest-result-detail { padding-top: 8px; color: var(--muted); font-size: .8rem; }
+.quest-totals .stats-grid { margin-top: 14px; }
+.quest-totals .stats-grid > div { background: transparent; }
+.quests-page .quest-totals p { font-size: .81rem; }
+@media (max-width: 359px) {
+  .quest-card .task-meta { margin-inline-start: 0; }
+}
+@media (min-width: 46rem) {
+  .quests-header .header-inner { min-height: 95px; padding-top: 18px; }
+  .quests-page { gap: 22px; }
+  .content.quests-content { padding-bottom: 26px; }
+  .quests-page .quests-progress { padding: 20px; }
+  .quests-progress .quests-progress-tip { display: block; }
+  .quests-page .quest-filters button { min-height: 48px; }
+  .quests-section { gap: 20px; }
+  .quests-page .quest-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .quests-page .quest-card {
+    min-height: 248px;
+    padding: 16px;
+    gap: 14px;
+    grid-template-rows: 1fr auto auto;
+  }
+  .quest-card .task-main {
+    align-items: start;
+    border-radius: 12px 12px 0 0;
+    border: 1px solid var(--border);
+    border-bottom: 0;
+    padding: 14px 12px 10px;
+  }
+  .quest-card .task-meta {
+    margin: -14px 0 0;
+    padding: 10px 12px 14px;
+    border: 1px solid var(--border);
+    border-top: 0;
+    border-radius: 0 0 12px 12px;
+  }
+  .quest-card.task-active .task-main, .quest-card.task-active .task-meta {
+    border-color: #7957a5;
+    background: #231f3b;
+  }
+  .quest-card .task-action { display: block; }
+  .quest-card-actions .action { min-height: 50px; }
+  .quest-disclosure { display: none; }
+  .quests-page .quest-totals { align-self: stretch; display: flex; flex-direction: column; justify-content: space-between; min-height: 248px; }
+  .quests-page .quests-weekly {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-areas: "heading week" "description week";
+    align-items: center;
+    gap: 6px 22px; min-height: 130px;
+  }
+  .quests-weekly .block-heading { grid-area: heading; }
+  .quests-weekly .week-days {
+    grid-area: week;
+    margin: 0;
+    gap: 6px;
+    padding: 14px;
+    border-radius: 12px;
+    background: #14192f;
+  }
+  .quests-weekly p { grid-area: description; font-size: .85rem; }
+}

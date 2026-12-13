@@ -1,0 +1,67 @@
+.profile-header .header-inner {
+  min-height: 78px;
+  padding-top: 14px;
+  align-items: center;
+}
+.profile-header h1 { font-size: clamp(1.6rem, 4.9vw, 2.25rem); }
+.content.profile-content { padding-block: 12px 18px; }
+.profile-page { gap: 16px; }
+.profile-overview { background: linear-gradient(120deg, #222441, var(--surface) 75%); padding: 15px; }
+.profile-overview-heading { display: none; }
+.profile-overview-grid { display: grid; gap: 14px; min-width: 0; }
+.profile-identity-card { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.profile-identity-card .student-avatar { width: 57px; height: 57px; border-radius: 17px; background: linear-gradient(135deg, #a756ed, #7749cf); color: #fff; }
+.student-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.profile-identity-copy { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.profile-identity-copy strong, .profile-identity-copy span { display: block; }
+.profile-identity-copy span { margin-top: 4px; color: var(--accent); font-size: .76rem; }
+.profile-balance { flex: 0 0 auto; }
+.profile-balance div { display: grid; justify-items: center; gap: 4px; }
+.profile-balance dt { order: 1; font-size: .68rem; color: var(--muted); }
+.profile-balance dd {
+  display: flex; align-items: center; gap: 5px; padding: 6px 10px;
+  border-radius: 12px; background: #30264d; color: #e5d7ff;
+  font-size: .91rem; font-weight: 700;
+}
+.profile-xp-card { min-width: 0; }
+.profile-xp-card .progress-hint { margin-top: 7px; font-size: .75rem; }
+.profile-stats { gap: 8px; }
+.profile-stats > div { padding: 12px 5px; justify-content: center; }
+.profile-stats > div:not(:nth-child(2)) dd { color: #f3effc; }
+.profile-achievements { display: grid; gap: 12px; }
+.profile-achievements .achievement-grid { margin: 0; gap: 8px; }
+.profile-achievements li { background: var(--surface); padding: 11px 5px; }
+.profile-achievements .symbol-box { width: 35px; height: 35px; }
+.profile-achievements strong { line-height: 1.25; }
+.profile-page .activity-history { padding: 14px; }
+.profile-page .activity-list li { background: transparent; padding: 9px 0; }
+.profile-settings { border-radius: 12px; border: 1px solid #41335e; background: #272140; }
+.profile-settings summary {
+  display: flex; align-items: center; gap: 9px; padding: 12px 14px;
+  cursor: pointer; list-style: none; font-size: .87rem; font-weight: 600;
+}
+.profile-settings summary::-webkit-details-marker { display: none; }
+.profile-settings summary > svg { color: var(--accent); flex: 0 0 auto; }
+.profile-settings-arrow { margin-inline-start: auto; display: flex; color: var(--accent); }
+.profile-settings[open] .profile-settings-arrow { transform: rotate(90deg); }
+.profile-settings-content { padding: 0 14px 12px; color: var(--muted); font-size: .85rem; line-height: 1.5; }
+.profile-settings-content .text-link { display: block; padding-block: 8px; }
+@media (min-width: 46rem) {
+  .profile-header .header-inner { min-height: 95px; padding-top: 18px; }
+  .content.profile-content { padding-bottom: 32px; }
+  .profile-page { gap: 24px; }
+  .profile-overview { padding: 22px; }
+  .profile-overview-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; gap: 10px; }
+  .profile-overview-heading span { font-size: .8rem; color: var(--muted); }
+  .profile-overview-grid { grid-template-columns: 1fr 1fr; gap: 18px; align-items: stretch; }
+  .profile-identity-card, .profile-xp-card { border: 1px solid var(--border); border-radius: 15px; padding: 20px 14px; }
+  .profile-identity-card .student-avatar { width: 49px; height: 49px; border-radius: 15px; }
+  .profile-balance dd { border: 1px solid var(--border); background: transparent; }
+  .profile-stats > div { padding-block: 19px; min-height: 100px; }
+  .profile-achievements li { padding: 16px 12px; min-height: 145px; justify-content: center; }
+  .profile-achievements strong { font-size: .9rem; }
+  .profile-page .activity-history { padding: 20px; }
+  .profile-page .activity-list { gap: 10px; }
+  .profile-page .activity-list li { background: #14192f; padding: 21px 14px; min-height: 122px; }
+  .profile-settings summary { min-height: 56px; }
+}
